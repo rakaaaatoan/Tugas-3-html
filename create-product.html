@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Create Product</title>
+    <style>
+        body {
+            font-family: "Times New Roman", serif;
+        }
+
+        .container {
+            width: 400px;
+            margin: 20px;
+        }
+
+        h1 {
+            margin-bottom: 5px;
+        }
+
+        h3 {
+            margin-top: 0;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        input[type="text"],
+        select,
+        textarea {
+            width: 100%;
+            margin-top: 5px;
+            padding: 4px;
+        }
+
+        textarea {
+            height: 100px;
+        }
+
+        .radio-group {
+            margin-top: 5px;
+        }
+
+        .price {
+            width: 100px;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 5px 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Create Product</h1>
+        <h3>Detail Product</h3>
+
+        <form>
+            <label>
+                Product name :
+                <input type="text" name="product_name">
+            </label>
+
+            <label>
+                Product Category :
+                <select name="product_category">
+                    <option value="">-- Select Category --</option>
+                    <option value="food">Food</option>
+                    <option value="electronics">Electronics</option>
+                    <option value="fashion">Fashion</option>
+                </select>
+            </label>
+
+            <label>Product Freshness :</label>
+            <div class="radio-group">
+                <input type="radio" name="freshness" value="brand_new"> Brand New<br>
+                <input type="radio" name="freshness" value="second_hand"> Second Hand<br>
+                <input type="radio" name="freshness" value="refurbished"> Refurbished
+            </div>
+
+            <label>
+                Image of Product :
+                <input type="file" name="product_image">
+            </label>
+
+            <label>
+                Additional Description
+                <textarea name="description"></textarea>
+            </label>
+
+            <label>
+                Product price :
+                <input type="text" name="price" value="$ 100" class="price">
+            </label>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+</body>
+
+</html>

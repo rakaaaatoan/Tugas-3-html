@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Create Account</title>
+    <style>
+        body {
+            font-family: "Times New Roman", serif;
+        }
+        .container {
+            width: 350px;
+            margin: 20px;
+        }
+        h1 {
+            margin-bottom: 5px;
+        }
+        h3 {
+            margin-top: 0;
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+        input[type="text"],
+        input[type="email"],
+        select {
+            width: 100%;
+            margin-top: 5px;
+            padding: 4px;
+        }
+        .radio-group,
+        .checkbox-group {
+            margin-top: 5px;
+        }
+        button {
+            margin-top: 15px;
+            padding: 5px 10px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Create Account</h1>
+    <h3>Detail Form</h3>
+
+    <form>
+        <label>
+            First name :
+            <input type="text" name="first_name">
+        </label>
+
+        <label>
+            Last name :
+            <input type="text" name="last_name">
+        </label>
+
+        <label>
+            Username :
+            <input type="text" name="username">
+        </label>
+
+        <label>
+            Email :
+            <input type="email" name="email">
+        </label>
+
+        <label>Gender :</label>
+        <div class="radio-group">
+            <input type="radio" name="gender" value="male"> cowok<br>
+            <input type="radio" name="gender" value="female"> cewek<br>
+            <input type="radio" name="gender" value="other"> lainya
+        </div>
+
+        <label>
+            Address :
+            <input type="text" name="address">
+        </label>
+
+        <label>
+            Address 2 :
+            <input type="text" name="address2">
+        </label>
+
+        <label>
+            Nationality :
+            <select name="nationality">
+                <option value="">-- Select Nationality --</option>
+                <option value="indonesia">Indonesia</option>
+                <option value="usa">USA</option>
+                <option value="uk">UK</option>
+            </select>
+        </label>
+
+        <label>Language Spoken :</label>
+        <div class="checkbox-group">
+            <input type="checkbox" name="language[]" value="indonesia"> Bahasa Indonesia<br>
+            <input type="checkbox" name="language[]" value="english"> English<br>
+            <input type="checkbox" name="language[]" value="other"> Other
+        </div>
+
+        <button type="submit">Create Account</button>
+    </form>
+</div>
+
+</body>
+</html>
